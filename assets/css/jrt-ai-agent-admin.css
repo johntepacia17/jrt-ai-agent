@@ -1,0 +1,86 @@
+/* Button next to API key */
+.jrt-ai-agent-field-row {
+	display: flex;
+	gap: 8px;
+	align-items: center;
+	flex-wrap: wrap;
+}
+
+/* Modal base */
+.jrt-ai-agent-modal[hidden] {
+	display: none;
+}
+
+.jrt-ai-agent-modal {
+	position: fixed;
+	inset: 0;
+	z-index: 100000; /* Above WP admin */
+}
+
+.jrt-ai-agent-modal__overlay {
+	position: absolute;
+	inset: 0;
+	background: rgba(0, 0, 0, 0.55);
+}
+
+.jrt-ai-agent-modal__panel {
+	position: relative;
+	max-width: 720px;
+	margin: 6vh auto;
+	background: #fff;
+	border-radius: 10px;
+	box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+	overflow: hidden;
+}
+
+.jrt-ai-agent-modal__header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding: 14px 16px;
+	border-bottom: 1px solid #e5e5e5;
+}
+
+.jrt-ai-agent-modal__title {
+	margin: 0;
+	font-size: 16px;
+}
+
+.jrt-ai-agent-modal__close {
+	cursor: pointer;
+	text-decoration: none;
+	font-size: 16px;
+}
+
+.jrt-ai-agent-modal__body {
+	padding: 16px;
+}
+
+.jrt-ai-agent-steps {
+	margin: 0;
+	padding-left: 18px;
+}
+
+.jrt-ai-agent-steps li {
+	margin: 6px 0;
+}
+
+.jrt-ai-agent-modal__note {
+	margin-top: 14px;
+	padding: 10px 12px;
+	border-left: 4px solid #d63638;
+	background: #fff5f5;
+}
+
+.jrt-ai-agent-modal__footer {
+	padding: 12px 16px;
+	border-top: 1px solid #e5e5e5;
+	display: flex;
+	justify-content: flex-end;
+	gap: 8px;
+}
+
+/* Optional: prevent background scroll when modal open */
+body.jrt-ai-agent-modal-open {
+	overflow: hidden;
+}
